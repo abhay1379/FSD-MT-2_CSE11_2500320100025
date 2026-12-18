@@ -14,10 +14,12 @@ app.use(express.json());
 // Room Routes
 const roomRoutes = require("./routes/roomRoutes");
 const customerRoutes = require("./routes/customerRoutes");
+const bookingRoutes = require("./bookingRoutes");
 
 app.use("/api/rooms", roomRoutes);
 // Customer Routes
 app.use("/api/customers", customerRoutes);
+app.use("/api/bookings", bookingRoutes);
 
 // Home Route
 app.get("/", (req, res) => {
